@@ -3,4 +3,4 @@ def add(a, b):
 
 print(add(10, 35))
 
-Print("****function success****")
+print("****function success****")
